@@ -8,12 +8,12 @@
 
 import Foundation
 
-@objc public class IHProducts: NSObject {
+@objc(IHProducts) public class IHProducts: NSObject {
 
    // Active products
-   public var activeProducts: [IHActiveProduct]
+   @objc public var activeProducts: [IHActiveProduct]
    // Products for sale
-   public var productsForSale: [IHProduct]
+   @objc public var productsForSale: [IHProduct]
 
    init(activeProducts: [IHActiveProduct], productsForSale: [IHProduct]) {
       self.activeProducts = activeProducts

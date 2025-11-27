@@ -9,7 +9,7 @@
 import Foundation
 import UIKit
 
-@objc public protocol IaphubDelegate: AnyObject {
+@objc(IaphubDelegate) public protocol IaphubDelegate: AnyObject {
     
    @objc optional func didReceiveBuyRequest(sku: String)
    @objc optional func didReceiveDeferredPurchase(transaction: IHReceiptTransaction)
@@ -18,7 +18,7 @@ import UIKit
    @objc optional func didReceiveError(err: IHError)
 }
 
-@objc public class Iaphub : NSObject {
+@objc(Iaphub) public class Iaphub : NSObject {
    
    static let shared = Iaphub()
 

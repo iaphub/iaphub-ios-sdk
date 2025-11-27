@@ -8,22 +8,22 @@
 
 import Foundation
 
-public class IHSubscriptionIntroPhase: NSObject, IHParsable {
+@objc(IHSubscriptionIntroPhase) public class IHSubscriptionIntroPhase: NSObject, IHParsable {
 
    // Phase type (Possible values: 'trial', 'intro')
-   public var type: String
+   @objc public var type: String
    // Phase price
-   public var price: Double
+   @objc public var price: Double
    // Phase currency
-   public var currency: String
+   @objc public var currency: String
    // Phase localized price
-   public var localizedPrice: String
+   @objc public var localizedPrice: String
    // Phase duration cycle specified in the ISO 8601 format
-   public var cycleDuration: String
+   @objc public var cycleDuration: String
    // Phase cycle count
-   public var cycleCount: Int
+   @objc public var cycleCount: Int
    // Phase payment type (Possible values: 'as_you_go', 'upfront')
-   public var payment: String
+   @objc public var payment: String
    
    required init(_ data: Dictionary<String, Any>) throws {
       // Checking mandatory properties

@@ -25,7 +25,7 @@ class IHLocalizedError: LocalizedError {
    
 }
 
-@objc public class IHError: NSObject, LocalizedError {
+@objc(IHError) public class IHError: NSObject, LocalizedError {
    
    @objc public let message: String
    @objc public let code: String

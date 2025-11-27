@@ -9,7 +9,7 @@
 import Foundation
 import StoreKit
 
-@objc public class IHActiveProduct: IHProduct {
+@objc(IHActiveProduct) public class IHActiveProduct: IHProduct {
 
    // Purchase id
    @objc public var purchase: String?

@@ -9,23 +9,23 @@
 import Foundation
 import StoreKit
 
-@objc public class IHReceipt: NSObject {
+@objc(IHReceipt) public class IHReceipt: NSObject {
 
    // Product id
-   public var token: String
+   @objc public var token: String
    // Product sku
-   public var sku: String
+   @objc public var sku: String
    // Receipt context
-   public var context: String
+   @objc public var context: String
    // Payment processor
-   public var paymentProcessor: String
+   @objc public var paymentProcessor: String
    // Receipt is finished
-   public var isFinished: Bool
+   @objc public var isFinished: Bool
    // Receipt process date
-   public var processDate: Date?
-   // Pricings
+   @objc public var processDate: Date?
+   // Pricings (internal only)
    public var pricings: [IHProductPricing] = []
-   // Purchase intent
+   // Purchase intent (internal only)
    public var purchaseIntent: String?
 
    init(token: String, sku: String, context: String, paymentProcessor: String) {

@@ -8,7 +8,7 @@
 
 import Foundation
 
-@objc public class IHReceiptTransaction: IHActiveProduct {
+@objc(IHReceiptTransaction) public class IHReceiptTransaction: IHActiveProduct {
    
    // Transaction webhook status
    @objc public var webhookStatus: String?

@@ -8,12 +8,12 @@
 
 import Foundation
 
-@objc public class IHRestoreResponse: NSObject {
+@objc(IHRestoreResponse) public class IHRestoreResponse: NSObject {
 
    // New purchases
-   public var newPurchases: [IHReceiptTransaction]
+   @objc public var newPurchases: [IHReceiptTransaction]
    // Extisting active products transferred to the user
-   public var transferredActiveProducts: [IHActiveProduct]
+   @objc public var transferredActiveProducts: [IHActiveProduct]
 
    init(newPurchases: [IHReceiptTransaction], transferredActiveProducts: [IHActiveProduct]) {
       self.newPurchases = newPurchases

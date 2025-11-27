@@ -8,7 +8,7 @@
 
 import Foundation
 
-public class IHProductDetails: NSObject, IHParsable {
+@objc(IHProductDetails) public class IHProductDetails: NSObject, IHParsable {
 
    // Product sku
    @objc public var sku: String

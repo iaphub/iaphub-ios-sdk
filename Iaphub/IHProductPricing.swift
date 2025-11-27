@@ -8,7 +8,7 @@
 
 import Foundation
 
-@objc public class IHProductPricing: NSObject {
+public class IHProductPricing: NSObject {
    // Product id
    public var id: String?
    // Product sku

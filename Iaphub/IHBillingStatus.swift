@@ -8,12 +8,12 @@
 
 import Foundation
 
-@objc public class IHBillingStatus: NSObject {
+@objc(IHBillingStatus) public class IHBillingStatus: NSObject {
 
    // Error
-   public var error: IHError?
+   @objc public var error: IHError?
    // Filtered product ids
-   public var filteredProductIds: [String]
+   @objc public var filteredProductIds: [String]
 
    init(error: IHError? = nil, filteredProductIds: [String] = []) {
       self.error = error
