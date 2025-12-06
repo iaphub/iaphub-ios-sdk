@@ -30,6 +30,10 @@ import Foundation
    // Data provided to the constructor
    internal var data: Dictionary<String, Any>
 
+   // Returns if the price should be updated from StoreKit
+   open var shouldUpdatePriceFromStoreKit: Bool {
+      return true
+   }
    
    required init(_ data: Dictionary<String, Any>) throws {
       // Checking mandatory properties
@@ -65,19 +69,20 @@ import Foundation
    
    public func setDetails(_ details: IHProductDetails) {
       // Update properties if not already defined by the parent object (with data coming from the API)
+      // Or if we should force update from StoreKit (e.g. Products for Sale)
       if (self.localizedTitle == nil) {
          self.localizedTitle = details.localizedTitle
       }
       if (self.localizedDescription == nil) {
          self.localizedDescription = details.localizedDescription
       }
-      if (self.price == nil) {
+      if (self.price == nil || self.shouldUpdatePriceFromStoreKit) {
          self.price = details.price
       }
-      if (self.currency == nil) {
+      if (self.currency == nil || self.shouldUpdatePriceFromStoreKit) {
          self.currency = details.currency
       }
-      if (self.localizedPrice == nil) {
+      if (self.localizedPrice == nil || self.shouldUpdatePriceFromStoreKit) {
          self.localizedPrice = details.localizedPrice
       }
       if (self.subscriptionDuration == nil) {

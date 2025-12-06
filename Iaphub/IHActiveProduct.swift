@@ -41,6 +41,10 @@ import StoreKit
    // Subscription period type ("normal", "trial", "intro")
    @objc public var subscriptionPeriodType: String?
 
+   override public var shouldUpdatePriceFromStoreKit: Bool {
+      return false
+   }
+
    
    required init(_ data: Dictionary<String, Any>) throws {
       var data = data
