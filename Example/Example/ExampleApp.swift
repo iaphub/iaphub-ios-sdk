@@ -23,6 +23,12 @@ extension Thread {
   }
 }
 
+extension ProcessInfo {
+   var isRunningXCTest: Bool {
+      return self.environment["XCTestConfigurationFilePath"] != nil
+   }
+}
+
 @main
 struct ExampleApp: App {
     @UIApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
@@ -44,6 +50,9 @@ struct ExampleApp: App {
 
 class AppDelegate: UIResponder, UIApplicationDelegate {
    func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey : Any]? = nil) -> Bool {
+      if ProcessInfo.processInfo.isRunningXCTest {
+         return true
+      }
       // Start IAPHUB
       Iaphub.delegate = self
       Iaphub.start(

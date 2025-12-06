@@ -14,5 +14,9 @@ class IHSDKTesting {
    var logs: Bool? = nil
    // BillingUnavailable
    var billingUnavailable: Bool? = nil
+   // Last API request
+   var lastApiRequest: HTTPURLResponse? = nil
+   // Last API request date
+   var lastApiRequestDate: Date? = nil
    
 }

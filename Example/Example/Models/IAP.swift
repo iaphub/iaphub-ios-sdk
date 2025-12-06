@@ -19,6 +19,9 @@ class IAP: ObservableObject {
    static let shared = IAP()
 
    init() {
+      if ProcessInfo.processInfo.isRunningXCTest {
+         return
+      }
       self.refreshProducts()
    }
    

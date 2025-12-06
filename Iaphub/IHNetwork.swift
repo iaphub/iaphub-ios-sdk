@@ -227,6 +227,9 @@ class IHNetwork {
             }
             // Add status code to infos
             infos["statusCode"] = "\(httpResponse.statusCode)"
+            // Save request for testing
+            Iaphub.shared.testing.lastApiRequest = httpResponse
+            Iaphub.shared.testing.lastApiRequestDate = Date()
             // Create network response
             var networkResponse = IHNetworkResponse(data: nil, httpResponse: httpResponse)
             // Return response on not modified status code
