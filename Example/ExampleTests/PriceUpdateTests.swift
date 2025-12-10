@@ -12,7 +12,7 @@ import StoreKitTest
 @available(iOS 14.0, *)
 class PriceUpdateTests: IaphubTestCase {
    
-   func test_reproduce_price_update_issue() async throws {
+   func test01_priceUpdate() async throws {
       let date1 = Date()
       var products = try await Iaphub.getProductsForSale()
       let product = products.first(where: { $0.sku == "renewable_subscription" })
