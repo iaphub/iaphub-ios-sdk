@@ -1,5 +1,5 @@
 PODS:
-  - Iaphub (4.6.6)
+  - Iaphub (4.6.7)
 
 DEPENDENCIES:
   - Iaphub (from `../`)
@@ -9,7 +9,7 @@ EXTERNAL SOURCES:
     :path: "../"
 
 SPEC CHECKSUMS:
-  Iaphub: 4a5d75c4d13b2fee4754745f1b47df02f6f36a5d
+  Iaphub: c04f61f333809ea14f5c314df590ac7037b45921
 
 PODFILE CHECKSUM: b319f9d3568fde04abe52f6ed91487583868bb24
 
