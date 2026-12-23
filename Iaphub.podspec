@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'Iaphub'
-  s.version          = '4.6.7'
+  s.version          = '4.6.8'
   s.summary          = 'iOS IAPHUB SDK'
 
   s.description      = <<-DESC
